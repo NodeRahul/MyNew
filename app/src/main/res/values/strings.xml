@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">FutureDoc</string>
+    <string name="home">Home</string>
+    <string name="ai_insights">AI Insights</string>
+    <string name="recent">Recent</string>
+    <string name="profile">Profile</string>
+</resources>
