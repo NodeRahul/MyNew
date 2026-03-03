@@ -1,0 +1,26 @@
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.example.futuredoc.ui.home.HomeFragment"
+        android:label="Home" />
+    <fragment
+        android:id="@+id/aiFragment"
+        android:name="com.example.futuredoc.ui.ai.AiFragment"
+        android:label="AI Insights" />
+    <fragment
+        android:id="@+id/settingsFragment"
+        android:name="com.example.futuredoc.ui.settings.SettingsFragment"
+        android:label="Settings" />
+    <fragment
+        android:id="@+id/recentFragment"
+        android:name="com.example.futuredoc.ui.main.PlaceholderFragment"
+        android:label="Recent" />
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.example.futuredoc.ui.main.PlaceholderFragment"
+        android:label="Profile" />
+</navigation>

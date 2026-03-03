@@ -1,0 +1,6 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/action_settings" android:title="Settings" />
+    <item android:id="@+id/action_ai_settings" android:title="AI Summary Settings" />
+    <item android:id="@+id/action_theme_toggle" android:title="Theme Toggle" />
+    <item android:id="@+id/action_about" android:title="About" />
+</menu>
